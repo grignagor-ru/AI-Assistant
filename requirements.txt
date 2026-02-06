@@ -1,0 +1,1 @@
+# External dependencies are optional; core agent runs on Python stdlib.
