@@ -1,0 +1,19 @@
+{
+  "log_level": "INFO",
+  "default_goal": "Собрать контекст устройства и показать уведомление",
+  "agent": {
+    "max_steps": 5
+  },
+  "memory": {
+    "db_path": "data/memory.sqlite3",
+    "json_path": "data/memory.json"
+  },
+  "llm": {
+    "provider": "hf",
+    "model": "mistralai/Mistral-7B-Instruct-v0.2",
+    "temperature": 0.2,
+    "max_tokens": 512,
+    "api_key": "",
+    "endpoint": ""
+  }
+}
